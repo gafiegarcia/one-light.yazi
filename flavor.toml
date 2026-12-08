@@ -1,0 +1,189 @@
+# one-light.yazi: One Light
+#
+# Yazi's built-in theme-light.toml with every ANSI color pinned to a hex value,
+# and an explicit text color on every colored block, so it looks (and stays readable)
+# the same in any terminal, whatever its palette.
+# Keys not listed here fall back to Yazi's preset.
+
+# : Manager {{{
+
+[mgr]
+cwd = { fg = "#0997B3" }
+
+# Find
+find_keyword  = { fg = "#C18401", bold = true, italic = true, underline = true }
+find_position = { fg = "#950095", bg = "reset", bold = true, italic = true }
+
+# Marker
+marker_copied   = { fg = "#50A14F", bg = "#50A14F" }
+marker_cut      = { fg = "#E45649", bg = "#E45649" }
+marker_marked   = { fg = "#0BBCD6", bg = "#0BBCD6" }
+marker_selected = { fg = "#D2B67C", bg = "#D2B67C" }
+
+# Count
+count_copied   = { fg = "#FAFAFA", bg = "#3F953A" }
+count_cut      = { fg = "#FAFAFA", bg = "#DE3E35" }
+count_selected = { fg = "#2A2C33", bg = "#C18401" }
+
+# Border
+border_style = { fg = "#939395" }
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+active   = { fg = "#FAFAFA", bg = "#2F5AF3", bold = true }
+inactive = { fg = "#2F5AF3", bg = "#E5E5E6" }
+
+# : }}}
+
+
+# : Mode {{{
+
+[mode]
+normal_main = { fg = "#FAFAFA", bg = "#2F5AF3", bold = true }
+normal_alt  = { fg = "#2F5AF3", bg = "#E5E5E6" }
+
+# Select mode
+select_main = { fg = "#FAFAFA", bg = "#DE3E35", bold = true }
+select_alt  = { fg = "#DE3E35", bg = "#E5E5E6" }
+
+# Unset mode
+unset_main = { fg = "#FAFAFA", bg = "#DE3E35", bold = true }
+unset_alt  = { fg = "#DE3E35", bg = "#E5E5E6" }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+# Permissions
+perm_sep   = { fg = "#7E8086" }
+perm_type  = { fg = "#3F953A" }
+perm_read  = { fg = "#C18401" }
+perm_write = { fg = "#DE3E35" }
+perm_exec  = { fg = "#0997B3" }
+
+# Progress
+progress_label  = { bold = true }
+progress_normal = { fg = "#3F953A", bg = "#E5E5E6" }
+progress_error  = { fg = "#C18401", bg = "#DE3E35" }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+border          = { fg = "#2F5AF3" }
+cand            = { fg = "#0997B3" }
+rest            = { fg = "#7E8086" }
+desc            = { fg = "#950095" }
+separator_style = { fg = "#7E8086" }
+
+# : }}}
+
+
+# : Confirmation {{{
+
+[confirm]
+border = { fg = "#2F5AF3" }
+title  = { fg = "#2F5AF3" }
+
+# : }}}
+
+
+# : Spotter {{{
+
+[spot]
+border = { fg = "#2F5AF3" }
+title  = { fg = "#2F5AF3" }
+
+# Table
+tbl_col  = { fg = "#2F5AF3" }
+tbl_cell = { fg = "#C18401", reversed = true }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "#3F953A" }
+title_warn  = { fg = "#C18401" }
+title_error = { fg = "#DE3E35" }
+
+# : }}}
+
+
+# : Picker {{{
+
+[pick]
+border = { fg = "#2F5AF3" }
+active = { fg = "#950095", bold = true }
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+border = { fg = "#2F5AF3" }
+
+# : }}}
+
+
+# : Completion {{{
+
+[cmp]
+border = { fg = "#2F5AF3" }
+
+# : }}}
+
+
+# : Tasks {{{
+
+[tasks]
+border  = { fg = "#2F5AF3" }
+hovered = { fg = "#950095", bold = true }
+
+# : }}}
+
+
+# : Help menu {{{
+
+[help]
+border = { fg = "#2F5AF3" }
+chord  = { fg = "#0997B3" }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#C18401" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#950095" },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#DE3E35" },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#0997B3" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#7E8086" },
+	# Special file
+	{ url = "*", is = "orphan", fg = "#FAFAFA", bg = "#DE3E35" },
+	{ url = "*", is = "exec"  , fg = "#3F953A" },
+	# Dummy file
+	{ url = "*", is = "dummy", fg = "#FAFAFA", bg = "#DE3E35" },
+	{ url = "*/", is = "dummy", fg = "#FAFAFA", bg = "#DE3E35" },
+	# Fallback
+	{ url = "*/", fg = "#2F5AF3" }
+]
+
+# : }}}
