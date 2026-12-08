@@ -1,8 +1,8 @@
 # One Light
 
-Yazi flavor with a [One Light](https://github.com/zed-industries/zed/tree/main/assets/themes/one) UI and matching One Light syntax highlighting, ported from Zed's One Light theme.
+Yazi's default UI in the One Light palette (One Light terminal colors, tuned for readability), with matching [One Light](https://github.com/zed-industries/zed/tree/main/assets/themes/one) syntax highlighting ported from Zed.
 
-- **UI:** Yazi's default light theme, with every color pinned to a One Light hex value instead of your terminal's ANSI palette. The status bar pills always have an explicit text color, so the mode label stays readable in any terminal (e.g. `NOR` is `#FAFAFA` on `#2F5AF3`, 5.2:1).
+- **UI:** Yazi's default light theme, recolored: every color pinned to a One Light hex value instead of your terminal's ANSI palette. The status bar pills always have an explicit text color, so the mode label stays readable in any terminal (e.g. `NOR` is `#FAFAFA` on `#2F5AF3`, 5.2:1).
 - **Syntax:** Zed's One Light syntax colors mapped onto TextMate scopes, so code previews match the editor.
 
 ## 👀 Preview
