@@ -4,7 +4,7 @@ Yazi's default UI in the One Light palette (One Light terminal colors, tuned for
 
 - **UI:** Yazi's default light theme, recolored: every color pinned to a One Light hex value instead of your terminal's ANSI palette. The status bar pills always have an explicit text color, so the mode label stays readable in any terminal (e.g. `NOR` is `#FAFAFA` on `#2F5AF3`, 5.2:1).
 - **Syntax:** a best-effort port of Zed's One Light syntax colors onto TextMate scopes. Yazi highlights code with syntect (the same engine and syntax definitions as `bat`), not Zed's tree-sitter, so some tokens can be scoped differently.
-  - **One deliberate override:** attributes (e.g. `onSubmit=` in JSX, `href=` in HTML) use One Light's property red `#D3604F` instead of the stock `#5C78E2`, which is the same blue as tags and leaves no separation between a tag and its attributes.
+  - **Includes my personal deliberate override:** attributes (e.g. `onSubmit=` in JSX, `href=` in HTML) use One Light's property red `#D3604F` instead of the stock `#5C78E2`, which is the same blue as tags and leaves no separation between a tag and its attributes.
   - Markdown headings are bold and italics are italic.
 
 ## 👀 Preview
