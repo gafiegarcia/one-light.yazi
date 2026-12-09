@@ -176,11 +176,22 @@
 			<key>name</key>
 			<string>Word operator</string>
 			<key>scope</key>
-			<string>keyword.operator.word, keyword.operator.new, keyword.operator.logical.python, keyword.operator.expression, keyword.operator.type</string>
+			<string>keyword.operator.word, keyword.operator.new, keyword.operator.logical.python, keyword.operator.expression, keyword.operator.type, keyword.operator.module</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
 				<string>#A449AB</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Arrow</string>
+			<key>scope</key>
+			<string>storage.type.function.arrow</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#3882B7</string>
 			</dict>
 		</dict>
 		<dict>
@@ -330,7 +341,7 @@
 			<key>name</key>
 			<string>Tag</string>
 			<key>scope</key>
-			<string>entity.name.tag, punctuation.definition.tag</string>
+			<string>entity.name.tag</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -374,11 +385,33 @@
 			<key>name</key>
 			<string>Brackets</string>
 			<key>scope</key>
-			<string>punctuation.section, punctuation.bracket, meta.brace</string>
+			<string>punctuation.section, punctuation.bracket, meta.brace, punctuation.definition.tag</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
 				<string>#4D4F52</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>JSX attribute =</string>
+			<key>scope</key>
+			<string>meta.jsx keyword.operator.assignment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#4D4F52</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>console</string>
+			<key>scope</key>
+			<string>support.type.object.console</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#242529</string>
 			</dict>
 		</dict>
 		<dict>
